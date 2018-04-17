@@ -9,6 +9,7 @@ https://github.com/git/git/tree/master/contrib/completion
   
 `$ mkdir -p /usr/local/git/contrib/completion/`  
 `$ mv git-completion.bash /usr/local/git/contrib/completion/`  
+`$ wget https://raw.github.com/git/git/master/contrib/completion/git-prompt.sh`  
   
 ## .bashrc
 次に.bashrcに以下の設定を記述する。  
