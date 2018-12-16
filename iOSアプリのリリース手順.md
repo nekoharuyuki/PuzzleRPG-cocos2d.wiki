@@ -453,3 +453,5 @@ App の公開の概要 - iTunes Connect デベロッパヘルプ
 本記事では、iOSアプリをApp Storeへリリースするために必要な作業を解説しました。
 
 リリース作業時の参考になれば幸いです。
+
+https://dev.classmethod.jp/smartphone/iphone/ios-app-how-to-release-2018/#appleid
