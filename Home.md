@@ -22,6 +22,8 @@ Androidアプリ開発アプリ開発をこれから勉強したいと考えて�
 
 * 開発環境の構築
 
+* [cocos2d xでプロジェクト作成時にすること](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/cocos2d-x%E3%81%A7%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BD%9C%E6%88%90%E6%99%82%E3%81%AB%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8)
+
 ### パズルRPGの開発
 
 * [戦闘画面の作成](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/%E6%88%A6%E9%97%98%E7%94%BB%E9%9D%A2%E3%81%AE%E4%BD%9C%E6%88%90)  
