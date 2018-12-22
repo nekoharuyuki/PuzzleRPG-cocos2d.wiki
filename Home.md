@@ -19,7 +19,7 @@ Androidアプリ開発アプリ開発をこれから勉強したいと考えて�
 ### Cocos2d-x
 プロジェクトで利用しているCocos2d-xというゲーム開発用フレームワークについて  
 
-* Cocos2d-xとは
+* [Cocos2d-xとは](https://github.com/nekoharuyuki/Study-cocos2d/wiki/Cocos2d-x%E3%81%A8%E3%81%AF)
 
 * 開発環境の構築
 
