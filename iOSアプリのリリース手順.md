@@ -138,7 +138,8 @@ developer.apple.comの「Certificates, Identifiers & Profiles」で作成する�
 各項目の詳細については以下のページで確認できます。
 
 [App 情報 - iTunes Connect デベロッパヘルプ](https://help.apple.com/app-store-connect/?lang=ja-jp#/dev219b53a88)
-選択/入力が完了したら「作成」をクリックします。情報の不足などの問題があればアラートが表示されるので修正しましょう。  
+選択/入力が完了したら「作成」をクリックします。  
+情報の不足などの問題があればアラートが表示されるので修正しましょう。  
   
 作成が完了すると、アプリのステータスは「提出準備中」になります。  
   
@@ -171,39 +172,41 @@ App情報ページでは以下の2つのセクションの設定値の確認/変
 ### 3.1.1 ローカライズ可能な情報
 プライバシーポリシーURLの提供が不要なアプリの場合、このセクション上の項目の変更は任意です。
 
-名前
-「アプリの基本情報を登録する」で入力した名前が設定される
-プライバシーポリシーURL
-基本的に設定は任意
-サブタイトル
-設定は任意
-iOS 11以降のデバイスで有効
-各項目の詳細については以下のページで確認できます。
-
-App 情報 - iTunes Connect デベロッパヘルプ
+* 名前
+  * 「アプリの基本情報を登録する」で入力した名前が設定される
+* プライバシーポリシーURL
+  * 基本的に設定は任意
+* サブタイトル
+  * 設定は任意
+  * iOS 11以降のデバイスで有効
+各項目の詳細については以下のページで確認できます。  
+  
+[App 情報 - iTunes Connect デベロッパヘルプ](https://help.apple.com/app-store-connect/?lang=ja-jp#/dev219b53a88)
+  
 ### 3.1.2 一般情報
 「プライマリカテゴリ」の選択だけを行えば、最低限の設定が完了します。
-
-バンドルID
-「アプリの基本情報を登録する」で入力したIDが表示される
-SKU
-「アプリの基本情報を登録する」で入力したIDが表示される
-Apple ID
-アプリの固有の識別子
-App Store上のアプリのページのURLなどに使用される
-プライマリ言語
-「アプリの基本情報を登録する」で選択した言語が表示される
-カテゴリ
-プライマリカテゴリを選択する(必須)
-セカンダリカテゴリを選択する(任意)
-カテゴリの説明:
-Categories and Discoverability - App Store - Apple Developer
-各項目の詳細については以下のページで確認できます。
-
-App 情報 - iTunes Connect デベロッパヘルプ
-参考
-App 情報の表示および編集 - iTunes Connect デベロッパヘルプ
-必須プロパティ、ローカライズ可能なプロパティ、編集可能なプロパティ - iTunes Connect デベロッパヘルプ
+  
+* バンドルID
+  * 「アプリの基本情報を登録する」で入力したIDが表示される
+* SKU
+  * 「アプリの基本情報を登録する」で入力したIDが表示される
+* Apple ID
+  * アプリの固有の識別子
+  * App Store上のアプリのページのURLなどに使用される
+* プライマリ言語
+  * 「アプリの基本情報を登録する」で選択した言語が表示される
+* カテゴリ
+  * プライマリカテゴリを選択する(必須)
+  * セカンダリカテゴリを選択する(任意)
+  * カテゴリの説明:
+[Categories and Discoverability - App Store - Apple Developer](https://developer.apple.com/app-store/categories/)  
+各項目の詳細については以下のページで確認できます。  
+  
+[App 情報 - iTunes Connect デベロッパヘルプ](https://help.apple.com/app-store-connect/?lang=ja-jp#/dev219b53a88)  
+  
+> 参考  
+> [App 情報の表示および編集 - iTunes Connect デベロッパヘルプ](https://help.apple.com/app-store-connect/?lang=ja-jp#/dev97865727c)
+> [必須プロパティ、ローカライズ可能なプロパティ、編集可能なプロパティ - iTunes Connect デベロッパヘルプ](https://help.apple.com/app-store-connect/?lang=ja-jp#/devfc3066644)
 
 ### 3.2 価格および配信状況
 以下の5つのセクションについて、設定値の確認/変更を行います。「価格表」の選択だけを行えば、最低限の設定が完了します。
