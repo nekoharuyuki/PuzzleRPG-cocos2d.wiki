@@ -7,12 +7,12 @@
 
 ### スマートフォンアプリ開発
 
-* iPhone(iOS)アプリ開発  
+* **iPhone(iOS)アプリ開発**  
 iPhone(iOS)アプリ開発をこれから勉強したいと考えている初心者向けに基礎から応用までまとめて紹介する。どうやって進めたら良いか分からないという人にも開発手順や便利なツールを知ることができる。
   * [Xcodeでよく使うショートカットまとめと解説](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Xcode%E3%81%A7%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%AB%E3%83%83%E3%83%88%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A8%E8%A7%A3%E8%AA%AC)
   * [iOSアプリをApp Storeへリリースする手順](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/iOS%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%89%8B%E9%A0%86)  
 　　
-* Androidアプリ開発  
+* **Androidアプリ開発**  
 Androidアプリ開発アプリ開発をこれから勉強したいと考えている初心者向けに基礎から応用までまとめて紹介する。どうやって進めたら良いか分からないという人にも開発手順や便利なツールを知ることができる。 
   * [Google Play StoreでAndroidアプリをリリースする手順](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Google-Play-Store%E3%81%A7Android%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86)
 
