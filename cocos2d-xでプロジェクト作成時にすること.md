@@ -1,7 +1,7 @@
 # プロジェクトの作成
-`cocos new MyGame -p com.kuwapp.mygame -l cpp -d ~/Projects`  
+`cocos new MyGame -p com.MyGame.mygame -l cpp -d ~/Projects`  
 MyGame プロジェクト名  
--p com.kuwapp.mygame パッケージ名  
+-p com.MyGame.mygame パッケージ名  
 -l cpp 言語  
 -d ~/Projects ディレクトリ  
   
