@@ -392,3 +392,26 @@ $ git mergetool -t <name_of_tool>
 ```
 $ git mergetool --tool-help
 ```
+
+***
+
+## originって何？
+originはリモートリポジトリのURLの別名を指す。
+gitのコンフィグで設定可能であり、originの現在の値は以下で確認可能。
+```
+実行例
+$ git remote get-url originXXXXX
+```
+
+## HEADって何？
+HEADは現在のブランチの先頭を意味する。
+
+### 1つ前のHEAD位置の指定の仕方
+* HEAD^
+* HEAD~
+
+### 2つ前のHEAD位置の指定の仕方
+* HEAD^^
+* HEAD~~
+* HEAD~2
+
