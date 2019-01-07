@@ -29,6 +29,7 @@ Androidアプリ開発アプリ開発をこれから勉強したいと考えて�
 アプリ開発を行う上で重要なのは、しっかり運用し収益化を図るということ。ただアプリ開発だけを行って満足してはいけない。ユーザーに使用してもらい、継続的に収益が発生するようにすることで、初めて意味のあるアプリになる。  
 アプリで継続的に収益を得るためには、どのような方法があるのか、実装方法と内容を解説する。  
   * [アプリで収益を得る方法 と アプリの課金モデルの選び方](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A7%E5%8F%8E%E7%9B%8A%E3%82%92%E5%BE%97%E3%82%8B%E6%96%B9%E6%B3%95-%E3%81%A8-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E8%AA%B2%E9%87%91%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E9%81%B8%E3%81%B3%E6%96%B9)
+  * [スマホゲームのKPI (Key Performance Indicator: 重要業績評価指標) の基本](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AEKPI-(Key-Performance-Indicator:-%E9%87%8D%E8%A6%81%E6%A5%AD%E7%B8%BE%E8%A9%95%E4%BE%A1%E6%8C%87%E6%A8%99)-%E3%81%AE%E5%9F%BA%E6%9C%AC)
   
 ### Cocos2d-x
 プロジェクトで利用しているCocos2d-xというゲーム開発用フレームワークについて  
