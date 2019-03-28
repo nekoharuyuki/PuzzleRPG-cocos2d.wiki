@@ -23,6 +23,7 @@ iPhone(iOS)アプリ開発をこれから勉強したいと考えている初心
 　　
 * **Androidアプリ開発**  
 Androidアプリ開発アプリ開発をこれから勉強したいと考えている初心者向けに基礎から応用までまとめて紹介する。どうやって進めたら良いか分からないという人にも開発手順や便利なツールを知ることができる。 
+  * [AndroidStudio&cmakeでcocos2d-xをビルドする](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/AndroidStudio&cmake%E3%81%A7cocos2d-x%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8B)
   * [Google Play StoreでAndroidアプリをリリースする手順](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Google-Play-Store%E3%81%A7Android%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86)
   
 * **アプリ内課金について**  
