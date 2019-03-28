@@ -59,3 +59,10 @@ CONFIGURE_DEPENDSはファイルが変更されたかどうかを取得してビ
 CMakeのドキュメントには、CONFIGURE_DEPENDSフラグは正しく動作しない場合があると書かれていましたが、Android Studioでは確認できる限りでは有効となっているようです。
 
 ともあれ、上記のようにCMakeLists.txtを変更したところ無事に以前と同じようにAndroid Studioでビルドができました。
+
+***
+
+* CMake
+https://cmake.org/
+* ドキュメント
+https://docs.cocos2d-x.org/cocos2d-x/en/installation/CMake-Guide.html
