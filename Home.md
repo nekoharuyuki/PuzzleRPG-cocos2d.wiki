@@ -32,21 +32,8 @@ Androidアプリ開発アプリ開発をこれから勉強したいと考えて�
   * [アプリ内課金を導入する際に知りたい！ 資金決済法とは](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/%E3%82%A2%E3%83%97%E3%83%AA%E5%86%85%E8%AA%B2%E9%87%91%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%84%EF%BC%81-%E8%B3%87%E9%87%91%E6%B1%BA%E6%B8%88%E6%B3%95%E3%81%A8%E3%81%AF)
   * [スマホゲームのKPI (Key Performance Indicator: 重要業績評価指標) の基本](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AEKPI-(Key-Performance-Indicator:-%E9%87%8D%E8%A6%81%E6%A5%AD%E7%B8%BE%E8%A9%95%E4%BE%A1%E6%8C%87%E6%A8%99)-%E3%81%AE%E5%9F%BA%E6%9C%AC)
   
-### Cocos2d-x
-プロジェクトで利用しているCocos2d-xというゲーム開発用フレームワークについて  
-
-* [Cocos2d-xとは](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Cocos2d-x%E3%81%A8%E3%81%AF)
-
-* [開発環境の構築](https://github.com/nekoharuyuki/Study-cocos2d/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89)
-     * Cocos2d-xに必要なものを準備
-     * Androidアプリのビルド
-       * [AndroidStudio&cmakeでcocos2d-xをビルドする](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/AndroidStudio&cmake%E3%81%A7cocos2d-x%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8B)
-     * iOSアプリのビルド
-
-* [cocos2d xでプロジェクト作成時にすること](https://github.com/nekoharuyuki/Study-cocos2d/wiki/cocos2d-x%E3%81%A7%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BD%9C%E6%88%90%E6%99%82%E3%81%AB%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8)
-
-* [cocos2d xのプロジェクトでLuaの環境設定](https://github.com/nekoharuyuki/Study-cocos2d/wiki/cocos2d-x%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%A7Lua%E3%81%AE%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)
-     * cocos2d-xで簡単なレベルデザインやレイアウト調整で使用するスクリプト言語
+### ゲーム開発用フレームワーク
+* [Cocos2d-x](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Cocos2d-x)
 
 ### パズルRPGの開発
 [サンプルコード](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/tree/fix/sample)
