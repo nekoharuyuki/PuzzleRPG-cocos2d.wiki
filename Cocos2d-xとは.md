@@ -1,4 +1,8 @@
 ## Cocos2d-xとは
+
+**Cocos2d-x**  
+https://www.cocos.com/en
+
 Cocos2d-x は 2D/3D ゲーム開発用のゲームフレームワークです。
 Cocos2d-xは、2Dゲームを作るためのフレームワークだ。3Dゲームの制作にはUnityを利用するのが一般的だが、2Dゲームの場合はCocos2d-xが開発環境のメジャーになりつつあります。
 
