@@ -2,7 +2,7 @@
 
 * [Cocos2d-xとは](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Cocos2d-x%E3%81%A8%E3%81%AF)
 
-* [開発環境の構築](https://github.com/nekoharuyuki/Study-cocos2d/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89)
+* [開発環境の構築](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89)
      * Cocos2d-xに必要なものを準備
      * Androidアプリのビルド
        * [AndroidStudio&cmakeでcocos2d-xをビルドする](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/AndroidStudio&cmake%E3%81%A7cocos2d-x%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8B)
