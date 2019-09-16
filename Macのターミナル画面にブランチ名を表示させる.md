@@ -1,4 +1,5 @@
 ## 作業前に知ること
+* [Homebrew](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Homebrew)
 * [.bash_profileと.bashrc](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/.bash_profile%E3%81%A8.bashrc)
 
 ## 作業内容
