@@ -1,5 +1,6 @@
 ## 作業前に知ること
-* [Homebrew](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Homebrew)
+* [Homebrew](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Homebrew)  
+Mac OS Xオペレーティングシステム上でソフトウェアの導入を単純化するパッケージ管理システム
 * [.bash_profileと.bashrc](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/.bash_profile%E3%81%A8.bashrc)
 
 ## 作業内容
