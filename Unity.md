@@ -9,7 +9,7 @@ https://unity.com/ja
 ### ソースコードのエディタについて
 ### アセットストアからダウンロードしたものをまとめる
 ### .gitignoreの設定
-[Unity向け .gitignoreの設定](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Unity%E5%90%91%E3%81%91-.gitignore%E3%81%AE%E8%A8%AD%E5%AE%9A)
+* [Unity向け .gitignoreの設定](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Unity%E5%90%91%E3%81%91-.gitignore%E3%81%AE%E8%A8%AD%E5%AE%9A)
 ### AndroidManifest.xmlの設定
 ### コーディング規約
 * 大人数で開発できるような設計
