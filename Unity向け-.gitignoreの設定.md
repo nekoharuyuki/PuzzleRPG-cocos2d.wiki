@@ -61,3 +61,4 @@ sysinfo.txt
 # Crashlytics generated file
 crashlytics-build.properties
 ```
+参考: https://github.com/github/gitignore/blob/master/Unity.gitignore
