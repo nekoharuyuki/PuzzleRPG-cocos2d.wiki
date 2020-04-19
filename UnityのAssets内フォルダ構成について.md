@@ -15,3 +15,33 @@
 
 **特殊なフォルダー名**  
 http://docs.unity3d.com/ja/current/Manual/SpecialFolders.html
+
+# Assetsフォルダ配下の構成例
+```
+┌ AssetBundleModule/ ・・・サブモジュール
+    ├ AssetBundles/・・・AssetBundleにビルドされるものを格納
+    └ Tools/・・・AssetBundleサブモジュール用のツール(主にアセットのチェッカー、ビューワー、非エンジニア向け機能)
+├ Project/・・・アプリに含まれるアセット
+    ├ Title/ 
+        └ (タイトルシーンのコンテンツが格納される)
+    ├ OutGame/
+        ├ Common/・・・OutGameの共通アセット
+        └ Display/・・・各画面
+            ├ Home/ ・・・ホーム画面ソースコード、prefab
+            ├ Quest/ ・・・Quest画面ソースコード、prefab
+            └ Menu/
+        └ Dialog/・・・ダイアログ(ポップアップ)
+            ├ Alert・・・アラートダイアログソースコード、prefab
+            └ Shop・・・ショップダイアログソースコード、prefab
+    ├ Battle/
+        └ (バトルシーンのコンテンツが格納される)
+    └ Resources/ ・・・ Projectで唯一のResourcesフォルダ。
+├ ExternalAssets/ ・・・外部アセット(アセットストアから落としたものとか)
+├ Modules/・・・サブモジュール群
+├ Preset/・・・プリセットデータ
+├ ScriptTemplates/・・・スクリプトテンプレート
+├ StreamingAssets/
+├ Tools/・・・開発ツール
+└ Sandbox/ ・・・テストコード格納
+    └ ohba_shunsuke/ ・・・各開発者ごとにディレクトリを切ったテストコード
+```
