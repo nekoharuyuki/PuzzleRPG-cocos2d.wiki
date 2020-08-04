@@ -14,4 +14,12 @@ Cocos2d-x 4.0をダウンロード
 brew install cmake
 ```
 
-## 
+## プロジェクト作成
+```
+$ cocos new HogeGame -p com.HogeGame -l cpp -d ~/
+```
+  
+new : HogeGame がプロジェクト名  
+-p : Android のパッケージ名  
+-l : 言語、cpp lua js を指定可能  
+-d : プロジェクトを作成するディレクトリのパス  
