@@ -23,3 +23,9 @@ new : HogeGame がプロジェクト名
 -p : Android のパッケージ名  
 -l : 言語、cpp lua js を指定可能  
 -d : プロジェクトを作成するディレクトリのパス  
+
+### iosの設定
+```
+$ <プロジェクトパス>/proj.ios_mac/ios
+$ cmake ../.. -GXcode -DCMAKE_SYSTEM_NAME=iOS -DCMAKE_OSX_SYSROOT=iphoneos
+```
