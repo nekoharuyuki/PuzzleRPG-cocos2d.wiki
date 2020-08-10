@@ -24,6 +24,7 @@ iPhone(iOS)アプリ開発をこれから勉強したいと考えている初心
 * **Androidアプリ開発**  
 Androidアプリ開発アプリ開発をこれから勉強したいと考えている初心者向けに基礎から応用までまとめて紹介する。どうやって進めたら良いか分からないという人にも開発手順や便利なツールを知ることができる。 
   * [Google Play StoreでAndroidアプリをリリースする手順](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Google-Play-Store%E3%81%A7Android%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%81%99%E3%82%8B%E6%89%8B%E9%A0%86)
+  * [Android向けPlayゲームサービスのスタートガイド](https://github.com/nekoharuyuki/PuzzleRPG-cocos2d/wiki/Android%E5%90%91%E3%81%91Play%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%AC%E3%82%A4%E3%83%89)
   
 * **アプリ内課金について**  
 アプリ開発を行う上で重要なのは、しっかり運用し収益化を図るということ。ただアプリ開発だけを行って満足してはいけない。ユーザーに使用してもらい、継続的に収益が発生するようにすることで、初めて意味のあるアプリになる。  
